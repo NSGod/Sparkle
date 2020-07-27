@@ -1272,20 +1272,8 @@
 		61CFB2C20E38496B007A1735 /* Drivers */ = {
 			isa = PBXGroup;
 			children = (
-				61B93B250DD0FDD300DCD2F8 /* SUAutomaticUpdateDriver.h */,
-				61B93B260DD0FDD300DCD2F8 /* SUAutomaticUpdateDriver.m */,
-				61F83F6F0DBFE137006FDD30 /* SUBasicUpdateDriver.h */,
-				61F83F700DBFE137006FDD30 /* SUBasicUpdateDriver.m */,
-				610134790DD2541A0049ACDF /* SUProbingUpdateDriver.h */,
-				6101347A0DD2541A0049ACDF /* SUProbingUpdateDriver.m */,
-				61B93C070DD112FF00DCD2F8 /* SUScheduledUpdateDriver.h */,
-				61B93C080DD112FF00DCD2F8 /* SUScheduledUpdateDriver.m */,
-				61B93A390DD02D6400DCD2F8 /* SUUIBasedUpdateDriver.h */,
-				61B93A3A0DD02D6400DCD2F8 /* SUUIBasedUpdateDriver.m */,
-				610134710DD250470049ACDF /* SUUpdateDriver.h */,
-				610134720DD250470049ACDF /* SUUpdateDriver.m */,
-				61A354530DF113C70076ECB1 /* SUUserInitiatedUpdateDriver.h */,
-				61A354540DF113C70076ECB1 /* SUUserInitiatedUpdateDriver.m */,
+				C14D467F23E07DAC003BCFC7 /* abstract */,
+				C14D468023E07DBD003BCFC7 /* concrete subclasses */,
 			);
 			name = Drivers;
 			sourceTree = "<group>";
@@ -1321,6 +1309,34 @@
 				720B16421C66433D006985FB /* UITests-Info.plist */,
 			);
 			path = UITests;
+			sourceTree = "<group>";
+		};
+		C14D467F23E07DAC003BCFC7 /* abstract */ = {
+			isa = PBXGroup;
+			children = (
+				610134710DD250470049ACDF /* SUUpdateDriver.h */,
+				610134720DD250470049ACDF /* SUUpdateDriver.m */,
+			);
+			name = abstract;
+			sourceTree = "<group>";
+		};
+		C14D468023E07DBD003BCFC7 /* concrete subclasses */ = {
+			isa = PBXGroup;
+			children = (
+				61F83F6F0DBFE137006FDD30 /* SUBasicUpdateDriver.h */,
+				61F83F700DBFE137006FDD30 /* SUBasicUpdateDriver.m */,
+				61B93B250DD0FDD300DCD2F8 /* SUAutomaticUpdateDriver.h */,
+				61B93B260DD0FDD300DCD2F8 /* SUAutomaticUpdateDriver.m */,
+				610134790DD2541A0049ACDF /* SUProbingUpdateDriver.h */,
+				6101347A0DD2541A0049ACDF /* SUProbingUpdateDriver.m */,
+				61B93C070DD112FF00DCD2F8 /* SUScheduledUpdateDriver.h */,
+				61B93C080DD112FF00DCD2F8 /* SUScheduledUpdateDriver.m */,
+				61B93A390DD02D6400DCD2F8 /* SUUIBasedUpdateDriver.h */,
+				61B93A3A0DD02D6400DCD2F8 /* SUUIBasedUpdateDriver.m */,
+				61A354530DF113C70076ECB1 /* SUUserInitiatedUpdateDriver.h */,
+				61A354540DF113C70076ECB1 /* SUUserInitiatedUpdateDriver.m */,
+			);
+			name = "concrete subclasses";
 			sourceTree = "<group>";
 		};
 		FA1941C40D94A6EA00DD942E /* Configurations */ = {
