@@ -2372,16 +2372,6 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = FA1941CA0D94A70100DD942E /* ConfigFrameworkDebug.xcconfig */;
 			buildSettings = {
-				WARNING_CFLAGS = (
-					"-Wall",
-					"-Weverything",
-					"-Wno-unused-macros",
-					"-Wno-gnu-statement-expression",
-					"-Wno-arc-repeated-use-of-weak",
-					"-Wno-auto-import",
-					"$(WARNING_CFLAGS_EXTRA)",
-					"-Wno-objc-messaging-id",
-				);
 			};
 			name = Coverage;
 		};
@@ -2435,16 +2425,6 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = FA1941CA0D94A70100DD942E /* ConfigFrameworkDebug.xcconfig */;
 			buildSettings = {
-				WARNING_CFLAGS = (
-					"-Wall",
-					"-Weverything",
-					"-Wno-unused-macros",
-					"-Wno-gnu-statement-expression",
-					"-Wno-arc-repeated-use-of-weak",
-					"-Wno-auto-import",
-					"$(WARNING_CFLAGS_EXTRA)",
-					"-Wno-objc-messaging-id",
-				);
 			};
 			name = Debug;
 		};
@@ -2452,16 +2432,6 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = FA1941D50D94A70100DD942E /* ConfigFrameworkRelease.xcconfig */;
 			buildSettings = {
-				WARNING_CFLAGS = (
-					"-Wall",
-					"-Weverything",
-					"-Wno-unused-macros",
-					"-Wno-gnu-statement-expression",
-					"-Wno-arc-repeated-use-of-weak",
-					"-Wno-auto-import",
-					"$(WARNING_CFLAGS_EXTRA)",
-					"-Wno-objc-messaging-id",
-				);
 			};
 			name = Release;
 		};
