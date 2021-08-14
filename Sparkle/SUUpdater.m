@@ -483,6 +483,11 @@ static NSString *const SUUpdaterDefaultsObservationContext = @"SUUpdaterDefaults
     return [self.host boolForKey:SUSendProfileInfoKey];
 }
 
+- (NSArray *)systemProfileArray
+{
+    return [SUSystemProfiler systemProfileArrayForHost:self.host];
+}
+
 static NSString *escapeURLComponent(NSString *str) {
     return [[[[str stringByAddingPercentEscapesUsingEncoding:NSUTF8StringEncoding]
              stringByReplacingOccurrencesOfString:@"=" withString:@"%3d"]

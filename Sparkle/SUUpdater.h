@@ -174,6 +174,15 @@ SU_EXPORT @interface SUUpdater : NSObject
 @property BOOL sendsSystemProfile;
 
 /*!
+ A property indicating the system profile information that would be sent when checking for updates.
+ */
+#if __has_feature(objc_generics)
+@property (readonly, nonatomic, copy) NSArray<NSDictionary<NSString *, NSString *> *> *systemProfileArray;
+#else
+@property (readonly, nonatomic, copy) NSArray *systemProfileArray;
+#endif
+
+/*!
  A property indicating the decryption password used for extracting updates shipped as Apple Disk Images (dmg)
  */
 @property (nonatomic, copy) NSString *decryptionPassword;
